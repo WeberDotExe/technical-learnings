@@ -1,0 +1,32 @@
+1.why do we need httpserver when we already using express server 
+2.what is the meaning of parse I mean whats the actual use of express.json
+3. io.on("connection", (socket) => {
+    console.log("Client connected:", socket.id);
+    ...
+  });    //in this line what is mean by io.on and explain the syntax like what type of data or logic it require to execute this syntax 
+
+4. socket.on("join-chat", (username) => {
+    ...
+    socket.data.username = cleanUsername;
+    socket.emit("chat-joined", { username, socketId });
+  });   //in this code I am seeing socket.on but earlier there was io.on so what socket is actually doing and what does on mean cuz it is the common factor in both  
+5.explain this too  socket.on("join-room", async (roomName) => {
+    ...
+    await socket.join(cleanRoom);
+    socket.data.room = cleanRoom;
+    socket.emit("room-joined", cleanRoom);
+  });  cuz I am seeing the same syntax but its doing different work so how they are able to do different work with same syntax
+6. socket.on("send-message", (data) => {
+    ...
+    const chatMessage = {
+      id: crypto.randomUUID(),
+      username,
+      senderId: socket.id,
+      room,
+
+      message: cleanMessage,
+      timestamp: new Date().toISOString(),
+    };
+
+    io.to(room).emit("receive-message", chatMessage);
+  }); // explain this too earlier I saw io.on but now io.to so after . what what method is there and what we can do with it 
