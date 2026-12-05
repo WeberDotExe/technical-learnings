@@ -1,5 +1,7 @@
-# Socket.IO — Learning & Implementation
-
+<p align="center">
+  <img src="./assets/sockethead.png" width="100%" alt="Socket.IO Repository Banner">
+</p>
+  
 A hands-on journey into real-time communication with Socket.IO, starting with the fundamentals and gradually building a room-based chat application with online presence and typing indicators.
 
 This repository contains the concepts I explored, the experiments I ran, and the application I built while learning how real-time communication works between a frontend and backend.
@@ -7,6 +9,14 @@ This repository contains the concepts I explored, the experiments I ran, and the
 ## What I Covered
 
 The learning is organized into five chapters, with each one building on the previous chapter.
+
+<p align="center">
+  <img
+    src="./assets/socketmiddle.png"
+    width="100%"
+    alt="Socket.IO Learning Journey"
+  >
+</p>
 
 ### 01. Socket.IO Fundamentals
 
@@ -66,6 +76,16 @@ Extended the chat application to show who's online and when someone is typing.
 - Animated typing indicator
 - Automatic stop-typing detection using `useRef` and timers
 - Temporary backend logging for debugging
+
+## Application Architecture
+
+<p align="center">
+  <img
+    src="./assets/sockettail.png"
+    width="100%"
+    alt="Real-Time Chat Application Architecture"
+  >
+</p>
 
 ## Project Structure
 
